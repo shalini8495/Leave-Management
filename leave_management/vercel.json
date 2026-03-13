@@ -1,14 +1,14 @@
 {
   "builds": [
     {
-      "src": "leave_management/wsgi.py",
+      "src": "manage.py",
       "use": "@vercel/python"
     }
   ],
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "leave_management/wsgi.py"
+      "dest": "manage.py"
     }
   ]
 }
